@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="QuanLyCauThu" Class="QuanLyCauThuDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="AppSettings" ConnectionString="Data Source=DESKTOP-9AGQ7OI;Initial Catalog=QuanLyCauThu;Integrated Security=True;Trust Server Certificate=True" SettingsObjectName="QuanLyCauThu.Properties.Settings" SettingsPropertyName="QuanLyCauThuConnectionString" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.DANGNHAP" Member="DANGNHAPs">
+    <Type Name="DANGNHAP">
+      <Column Name="HoTen" Type="System.String" DbType="NVarChar(100) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="TenDangNhap" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="MatKhau" Type="System.String" DbType="VarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="Quyen" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.HOPDONG" Member="HOPDONGs">
+    <Type Name="HOPDONG">
+      <Column Name="MaHD" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="MaCT" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CLBTruoc" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="NgayBatDau" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="NgayKetThuc" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="GiaTriChuyenNhuong" Type="System.Decimal" DbType="Money" CanBeNull="true" />
+      <Column Name="Luong" Type="System.Decimal" DbType="Money" CanBeNull="true" />
+      <Column Name="DonVi" Type="System.String" DbType="Char(5)" CanBeNull="true" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Association Name="CAUTHU_HOPDONG" Member="CAUTHU" ThisKey="MaCT" OtherKey="MaCT" Type="CAUTHU" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.LICHTAP" Member="LICHTAPs">
+    <Type Name="LICHTAP">
+      <Column Name="MaLich" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="NgayTap" Type="System.DateTime" DbType="Date NOT NULL" CanBeNull="false" />
+      <Column Name="GioBatDau" Type="System.TimeSpan" DbType="Time NOT NULL" CanBeNull="false" />
+      <Column Name="GioKetThuc" Type="System.TimeSpan" DbType="Time NOT NULL" CanBeNull="false" />
+      <Column Name="DiaDiem" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="NoiDungTap" Type="System.String" DbType="NVarChar(255) NOT NULL" CanBeNull="false" />
+      <Column Name="HLVPhuTrach" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Association Name="NHANVIEN_LICHTAP" Member="NHANVIEN" ThisKey="HLVPhuTrach" OtherKey="MaNV" Type="NHANVIEN" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.SUCKHOE" Member="SUCKHOEs">
+    <Type Name="SUCKHOE">
+      <Column Name="MaSK" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="MaCT" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TinhTrang" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="NgayKiemTra" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
+      <Association Name="CAUTHU_SUCKHOE" Member="CAUTHU" ThisKey="MaCT" OtherKey="MaCT" Type="CAUTHU" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.THONGKE" Member="THONGKEs">
+    <Type Name="THONGKE">
+      <Column Name="MaTK" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="MaCT" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="MuaGiai" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="SoLanRaSan" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="SoBanThang" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="SoKienTao" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TheVang" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TheDo" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="CAUTHU_THONGKE" Member="CAUTHU" ThisKey="MaCT" OtherKey="MaCT" Type="CAUTHU" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.CAUTHU" Member="CAUTHUs">
+    <Type Name="CAUTHU">
+      <Column Name="MaCT" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="TenCauThu" Type="System.String" DbType="NVarChar(100) NOT NULL" CanBeNull="false" />
+      <Column Name="ChieuCao_CanNang" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="SoAo" Type="System.Byte" DbType="TinyInt" CanBeNull="true" />
+      <Column Name="ViTri" Type="System.String" DbType="Char(10)" CanBeNull="true" />
+      <Column Name="NgaySinh" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="QuocTich" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="AnhCauThu" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Association Name="CAUTHU_HOPDONG" Member="HOPDONGs" ThisKey="MaCT" OtherKey="MaCT" Type="HOPDONG" />
+      <Association Name="CAUTHU_SUCKHOE" Member="SUCKHOEs" ThisKey="MaCT" OtherKey="MaCT" Type="SUCKHOE" />
+      <Association Name="CAUTHU_THONGKE" Member="THONGKEs" ThisKey="MaCT" OtherKey="MaCT" Type="THONGKE" />
+    </Type>
+  </Table>
+  <Table Name="dbo.NHANVIEN" Member="NHANVIENs">
+    <Type Name="NHANVIEN">
+      <Column Name="MaNV" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="HoTen" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="ChucVu" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="NgaySinh" Type="System.DateTime" DbType="Date" CanBeNull="true" />
+      <Column Name="Luong" Type="System.Decimal" DbType="Money" CanBeNull="true" />
+      <Column Name="DonVi" Type="System.String" DbType="Char(5)" CanBeNull="true" />
+      <Column Name="QuocTich" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="AnhNhanVien" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Association Name="NHANVIEN_LICHTAP" Member="LICHTAPs" ThisKey="MaNV" OtherKey="HLVPhuTrach" Type="LICHTAP" />
+    </Type>
+  </Table>
+  <Table Name="dbo.THANHVIEN" Member="THANHVIENs">
+    <Type Name="THANHVIEN">
+      <Column Name="MSSV" Type="System.String" DbType="VarChar(50) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="Ten" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="PhanCong" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
+      <Column Name="AnhThanhVien" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+    </Type>
+  </Table>
+</Database>

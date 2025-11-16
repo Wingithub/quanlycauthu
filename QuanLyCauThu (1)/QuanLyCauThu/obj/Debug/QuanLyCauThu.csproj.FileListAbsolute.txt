@@ -1,0 +1,150 @@
+D:\C#\QuanLyCauThu\QuanLyCauThu\bin\Debug\QuanLyCauThu.exe.config
+D:\C#\QuanLyCauThu\QuanLyCauThu\bin\Debug\QuanLyCauThu.exe
+D:\C#\QuanLyCauThu\QuanLyCauThu\bin\Debug\QuanLyCauThu.pdb
+D:\C#\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.csproj.AssemblyReference.cache
+D:\C#\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmDangNhap.resources
+D:\C#\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.Properties.Resources.resources
+D:\C#\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.csproj.GenerateResource.cache
+D:\C#\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.csproj.CoreCompileInputs.cache
+D:\C#\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.exe
+D:\C#\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.pdb
+D:\C#\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.exe.config
+D:\C#\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmDangKi.resources
+D:\C#\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmTrangChu.resources
+D:\C#\QuanLyCauThu\QuanLyCauThu\bin\Debug\SunnyUI.Common.dll
+D:\C#\QuanLyCauThu\QuanLyCauThu\bin\Debug\SunnyUI.dll
+D:\C#\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCa.3EFEBA9A.Up2Date
+D:\C#\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmQuenMatKhaucs.resources
+D:\database\QuanLyCauThu\QuanLyCauThu\bin\Debug\QuanLyCauThu.exe.config
+D:\database\QuanLyCauThu\QuanLyCauThu\bin\Debug\QuanLyCauThu.exe
+D:\database\QuanLyCauThu\QuanLyCauThu\bin\Debug\QuanLyCauThu.pdb
+D:\database\QuanLyCauThu\QuanLyCauThu\bin\Debug\SunnyUI.Common.dll
+D:\database\QuanLyCauThu\QuanLyCauThu\bin\Debug\SunnyUI.dll
+D:\database\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.csproj.AssemblyReference.cache
+D:\database\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.exe.config
+D:\database\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmDangKi.resources
+D:\database\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmDangNhap.resources
+D:\database\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmQuenMatKhaucs.resources
+D:\database\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.Properties.Resources.resources
+D:\database\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.csproj.GenerateResource.cache
+D:\database\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.csproj.CoreCompileInputs.cache
+D:\database\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCa.3EFEBA9A.Up2Date
+D:\database\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.exe
+D:\database\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.pdb
+D:\database\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.Main.resources
+D:\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.csproj.AssemblyReference.cache
+D:\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.Forms.chfrmCauThu.resources
+D:\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.Forms.chfrmLichTap.resources
+D:\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.Forms.chfrmNhanVien.resources
+D:\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmChiTietCT.resources
+D:\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmDangKi.resources
+D:\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmDangNhap.resources
+D:\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmQuenMatKhaucs.resources
+D:\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.Main.resources
+D:\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.Properties.Resources.resources
+D:\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.csproj.GenerateResource.cache
+D:\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.csproj.CoreCompileInputs.cache
+D:\QuanLyCauThu\QuanLyCauThu\bin\Debug\QuanLyCauThu.exe.config
+D:\QuanLyCauThu\QuanLyCauThu\bin\Debug\QuanLyCauThu.exe
+D:\QuanLyCauThu\QuanLyCauThu\bin\Debug\QuanLyCauThu.pdb
+D:\QuanLyCauThu\QuanLyCauThu\bin\Debug\SunnyUI.Common.dll
+D:\QuanLyCauThu\QuanLyCauThu\bin\Debug\SunnyUI.dll
+D:\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCa.3EFEBA9A.Up2Date
+D:\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.exe
+D:\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.pdb
+D:\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.exe.config
+D:\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.Resources.Main.resources
+D:\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmThongKeCT.resources
+D:\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmHopDongCT.resources
+D:\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.Forms.frmChiTietLT.resources
+D:\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmChiTietNV.resources
+D:\database\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.Forms.frmChiTietLT.resources
+D:\database\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.Forms.chfrmCauThu.resources
+D:\database\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.Forms.chfrmLichTap.resources
+D:\database\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.Forms.chfrmNhanVien.resources
+D:\database\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmChiTietCT.resources
+D:\database\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmChiTietNV.resources
+D:\database\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmHopDongCT.resources
+D:\database\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmThongKeCT.resources
+D:\database\QuanLyCauThu\QuanLyCauThu\obj\Debug\QuanLyCauThu.Forms.chfrmThanhVien.resources
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\QuanLyCauThu.exe.config
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\QuanLyCauThu.exe
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\QuanLyCauThu.pdb
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\SunnyUI.Common.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\SunnyUI.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.csproj.AssemblyReference.cache
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.exe.config
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.Forms.chfrmThanhVien.resources
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.Forms.frmChiTietLT.resources
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.Forms.chfrmCauThu.resources
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.Forms.chfrmLichTap.resources
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.Forms.chfrmNhanVien.resources
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmChiTietCT.resources
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmChiTietNV.resources
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmDangKi.resources
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmDangNhap.resources
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmHopDongCT.resources
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmQuenMatKhaucs.resources
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmThongKeCT.resources
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.Main.resources
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.Properties.Resources.resources
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.csproj.GenerateResource.cache
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.csproj.CoreCompileInputs.cache
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCa.3EFEBA9A.Up2Date
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.exe
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.pdb
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmChiTietThanhVien.resources
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\Microsoft.ReportViewer.WinForms.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\EnvDTE.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\stdole.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmThongKePrinter.resources
+D:\QuanLyCauThu (1)\QuanLyCauThu\obj\Debug\QuanLyCauThu.frmCauThuPrinter.resources

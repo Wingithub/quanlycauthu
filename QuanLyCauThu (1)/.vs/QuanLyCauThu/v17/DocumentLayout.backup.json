@@ -1,0 +1,816 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\QuanLyCauThu (1)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmcauthuprinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmcauthuprinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|d:\\quanlycauthu (1)\\quanlycauthu\\reportthongke.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\reportthongke.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmcauthuprinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmcauthuprinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmchitietnv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmchitietnv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmquenmatkhaucs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmquenmatkhaucs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmdangki.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmdangki.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmthongkect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmthongkect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmthongkeprinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmthongkeprinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmhopdongct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmhopdongct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmchitietthanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmchitietthanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmchitietlt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmchitietlt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmchitietct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmchitietct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\main.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\thongke.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\thongke.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|d:\\quanlycauthu (1)\\quanlycauthu\\quanlycauthudataset1.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\quanlycauthudataset1.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\quanlycauthudataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\quanlycauthudataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\forms\\chfrmcauthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\forms\\chfrmcauthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\themecolor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\themecolor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmthongkeprinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmthongkeprinter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\forms\\chfrmcauthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\forms\\chfrmcauthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\forms\\chfrmthanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\forms\\chfrmthanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmthongkect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmthongkect.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmthongkeprinter.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmthongkeprinter.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmthongkeprinter.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmthongkeprinter.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmchitietct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmchitietct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\forms\\chfrmlichtap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\forms\\chfrmlichtap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\forms\\chfrmnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\forms\\chfrmnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmchitietthanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmchitietthanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\forms\\chfrmthanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\forms\\chfrmthanhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmchitietlt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmchitietlt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\forms\\chfrmlichtap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\forms\\chfrmlichtap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmchitietnv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmchitietnv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmhopdongct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmhopdongct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmquenmatkhaucs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmquenmatkhaucs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmdangki.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmdangki.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\forms\\chfrmnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\forms\\chfrmnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmhopdongct.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmhopdongct.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\forms\\chfrmlichtap.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\forms\\chfrmlichtap.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmchitietlt.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmchitietlt.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\phanquyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\phanquyen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\resources\\log-out.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\resources\\log-out.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\frmchitietct.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\frmchitietct.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|D:\\QuanLyCauThu (1)\\quanlycauthu\\quanlycauthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDFEDCCF-28B3-4062-BBA8-C6F97988A7C0}|QuanLyCauThu\\QuanLyCauThu.csproj|solutionrelative:quanlycauthu\\quanlycauthu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmChiTietNV.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmChiTietNV.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmChiTietNV.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmChiTietNV.cs [Design]",
+              "RelativeToolTip": "QuanLyCauThu\\frmChiTietNV.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T04:18:35.876Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Main.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Main.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\Main.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Main.cs [Design]",
+              "RelativeToolTip": "QuanLyCauThu\\Main.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T08:06:54.98Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReportThongKe.rdlc [Design]",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\ReportThongKe.rdlc",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\ReportThongKe.rdlc",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\ReportThongKe.rdlc [Design]",
+              "RelativeToolTip": "QuanLyCauThu\\ReportThongKe.rdlc [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2025-11-15T14:51:01.225Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmCauThuPrinter.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmCauThuPrinter.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmCauThuPrinter.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmCauThuPrinter.cs [Design]*",
+              "RelativeToolTip": "QuanLyCauThu\\frmCauThuPrinter.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T03:58:34.852Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmCauThuPrinter.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmCauThuPrinter.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmCauThuPrinter.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmCauThuPrinter.cs*",
+              "RelativeToolTip": "QuanLyCauThu\\frmCauThuPrinter.cs*",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAwBcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T03:59:09.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmQuenMatKhaucs.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmQuenMatKhaucs.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmQuenMatKhaucs.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmQuenMatKhaucs.cs [Design]",
+              "RelativeToolTip": "QuanLyCauThu\\frmQuenMatKhaucs.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T06:14:08.704Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmDangKi.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmDangKi.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmDangKi.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmDangKi.cs [Design]",
+              "RelativeToolTip": "QuanLyCauThu\\frmDangKi.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T08:02:54.469Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmDangNhap.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmDangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmDangNhap.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmDangNhap.cs [Design]",
+              "RelativeToolTip": "QuanLyCauThu\\frmDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T08:02:58.23Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmThongKeCT.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmThongKeCT.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmThongKeCT.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmThongKeCT.cs [Design]",
+              "RelativeToolTip": "QuanLyCauThu\\frmThongKeCT.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T04:30:40.317Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmThongKePrinter.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmThongKePrinter.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmThongKePrinter.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmThongKePrinter.cs [Design]",
+              "RelativeToolTip": "QuanLyCauThu\\frmThongKePrinter.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T14:37:15.89Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmHopDongCT.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmHopDongCT.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmHopDongCT.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmHopDongCT.cs [Design]",
+              "RelativeToolTip": "QuanLyCauThu\\frmHopDongCT.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T03:51:11.546Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmChiTietThanhVien.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmChiTietThanhVien.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmChiTietThanhVien.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmChiTietThanhVien.cs [Design]",
+              "RelativeToolTip": "QuanLyCauThu\\frmChiTietThanhVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T09:03:07.107Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmChiTietLT.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmChiTietLT.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmChiTietLT.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmChiTietLT.cs [Design]",
+              "RelativeToolTip": "QuanLyCauThu\\frmChiTietLT.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:28:02.971Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmChiTietCT.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmChiTietCT.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmChiTietCT.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmChiTietCT.cs [Design]",
+              "RelativeToolTip": "QuanLyCauThu\\frmChiTietCT.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:45:43.657Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Main.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Main.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\Main.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Main.cs",
+              "RelativeToolTip": "QuanLyCauThu\\Main.cs",
+              "ViewState": "AgIAAN4AAAAAAAAAAAAnwAEBAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T15:37:36.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ThongKe.rdlc [Design]",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\ThongKe.rdlc",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\ThongKe.rdlc",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\ThongKe.rdlc [Design]",
+              "RelativeToolTip": "QuanLyCauThu\\ThongKe.rdlc [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2025-11-15T14:31:51.546Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "QuanLyCauThuDataSet1.xsd",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\QuanLyCauThuDataSet1.xsd",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\QuanLyCauThuDataSet1.xsd",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\QuanLyCauThuDataSet1.xsd",
+              "RelativeToolTip": "QuanLyCauThu\\QuanLyCauThuDataSet1.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2025-11-16T04:20:28.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "QuanLyCauThuDataSet.xsd",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\QuanLyCauThuDataSet.xsd",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\QuanLyCauThuDataSet.xsd",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\QuanLyCauThuDataSet.xsd",
+              "RelativeToolTip": "QuanLyCauThu\\QuanLyCauThuDataSet.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2025-11-15T16:12:25.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "chfrmCauThu.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Forms\\chfrmCauThu.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\Forms\\chfrmCauThu.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Forms\\chfrmCauThu.cs",
+              "RelativeToolTip": "QuanLyCauThu\\Forms\\chfrmCauThu.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAIA6wMUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:31:03.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "frmThongKePrinter.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmThongKePrinter.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmThongKePrinter.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmThongKePrinter.cs",
+              "RelativeToolTip": "QuanLyCauThu\\frmThongKePrinter.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAASwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T15:01:26.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ThemeColor.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\ThemeColor.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\ThemeColor.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\ThemeColor.cs",
+              "RelativeToolTip": "QuanLyCauThu\\ThemeColor.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwDIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T13:39:20.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "chfrmCauThu.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Forms\\chfrmCauThu.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\Forms\\chfrmCauThu.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Forms\\chfrmCauThu.cs [Design]",
+              "RelativeToolTip": "QuanLyCauThu\\Forms\\chfrmCauThu.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T12:15:57.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "chfrmThanhVien.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Forms\\chfrmThanhVien.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\Forms\\chfrmThanhVien.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Forms\\chfrmThanhVien.cs [Design]",
+              "RelativeToolTip": "QuanLyCauThu\\Forms\\chfrmThanhVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:42:03.056Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\Program.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Program.cs",
+              "RelativeToolTip": "QuanLyCauThu\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAmwA8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T09:16:51.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "frmThongKeCT.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmThongKeCT.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmThongKeCT.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmThongKeCT.cs",
+              "RelativeToolTip": "QuanLyCauThu\\frmThongKeCT.cs",
+              "ViewState": "AgIAANYAAAAAAAAAAAAnwOQAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T14:59:08.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "frmThongKePrinter.Designer.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmThongKePrinter.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmThongKePrinter.Designer.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmThongKePrinter.Designer.cs",
+              "RelativeToolTip": "QuanLyCauThu\\frmThongKePrinter.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T15:09:20.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "frmThongKePrinter.resx",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmThongKePrinter.resx",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmThongKePrinter.resx",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmThongKePrinter.resx",
+              "RelativeToolTip": "QuanLyCauThu\\frmThongKePrinter.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-11-15T15:09:23.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "frmChiTietCT.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmChiTietCT.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmChiTietCT.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmChiTietCT.cs",
+              "RelativeToolTip": "QuanLyCauThu\\frmChiTietCT.cs",
+              "ViewState": "AgIAAL8AAAAAAAAAAAAkwNAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T08:15:44.403Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "chfrmLichTap.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Forms\\chfrmLichTap.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\Forms\\chfrmLichTap.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Forms\\chfrmLichTap.cs [Design]",
+              "RelativeToolTip": "QuanLyCauThu\\Forms\\chfrmLichTap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T08:09:08.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "chfrmNhanVien.cs [Design]",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Forms\\chfrmNhanVien.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\Forms\\chfrmNhanVien.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Forms\\chfrmNhanVien.cs [Design]",
+              "RelativeToolTip": "QuanLyCauThu\\Forms\\chfrmNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T03:41:24.143Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "frmChiTietThanhVien.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmChiTietThanhVien.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmChiTietThanhVien.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmChiTietThanhVien.cs",
+              "RelativeToolTip": "QuanLyCauThu\\frmChiTietThanhVien.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAIA4wD8AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T09:03:09.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "chfrmThanhVien.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Forms\\chfrmThanhVien.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\Forms\\chfrmThanhVien.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Forms\\chfrmThanhVien.cs",
+              "RelativeToolTip": "QuanLyCauThu\\Forms\\chfrmThanhVien.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAADwvz0AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T08:42:30.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "frmChiTietLT.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmChiTietLT.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmChiTietLT.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmChiTietLT.cs",
+              "RelativeToolTip": "QuanLyCauThu\\frmChiTietLT.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T03:32:01.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "chfrmLichTap.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Forms\\chfrmLichTap.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\Forms\\chfrmLichTap.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Forms\\chfrmLichTap.cs",
+              "RelativeToolTip": "QuanLyCauThu\\Forms\\chfrmLichTap.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAkwFgAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T08:41:23.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "frmChiTietNV.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmChiTietNV.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmChiTietNV.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmChiTietNV.cs",
+              "RelativeToolTip": "QuanLyCauThu\\frmChiTietNV.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAewCUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T03:15:10.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "frmHopDongCT.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmHopDongCT.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmHopDongCT.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmHopDongCT.cs",
+              "RelativeToolTip": "QuanLyCauThu\\frmHopDongCT.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwB8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T07:12:41.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "frmQuenMatKhaucs.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmQuenMatKhaucs.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmQuenMatKhaucs.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmQuenMatKhaucs.cs",
+              "RelativeToolTip": "QuanLyCauThu\\frmQuenMatKhaucs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T08:03:12.856Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "frmDangKi.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmDangKi.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmDangKi.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmDangKi.cs",
+              "RelativeToolTip": "QuanLyCauThu\\frmDangKi.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T07:21:06.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "frmDangNhap.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmDangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmDangNhap.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmDangNhap.cs",
+              "RelativeToolTip": "QuanLyCauThu\\frmDangNhap.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T08:03:03.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "chfrmNhanVien.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Forms\\chfrmNhanVien.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\Forms\\chfrmNhanVien.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Forms\\chfrmNhanVien.cs",
+              "RelativeToolTip": "QuanLyCauThu\\Forms\\chfrmNhanVien.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAjwGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T03:49:55.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "frmHopDongCT.Designer.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmHopDongCT.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmHopDongCT.Designer.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmHopDongCT.Designer.cs",
+              "RelativeToolTip": "QuanLyCauThu\\frmHopDongCT.Designer.cs",
+              "ViewState": "AgIAAGgBAAAAAAAAAAAUwGgBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T06:12:59.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "chfrmLichTap.Designer.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Forms\\chfrmLichTap.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\Forms\\chfrmLichTap.Designer.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Forms\\chfrmLichTap.Designer.cs",
+              "RelativeToolTip": "QuanLyCauThu\\Forms\\chfrmLichTap.Designer.cs",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAAALoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:20:33.206Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "frmChiTietLT.Designer.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmChiTietLT.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmChiTietLT.Designer.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmChiTietLT.Designer.cs",
+              "RelativeToolTip": "QuanLyCauThu\\frmChiTietLT.Designer.cs",
+              "ViewState": "AgIAAAkBAAAAAAAAAAArwB0BAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T16:45:07.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "PhanQuyen.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\PhanQuyen.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\PhanQuyen.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\PhanQuyen.cs",
+              "RelativeToolTip": "QuanLyCauThu\\PhanQuyen.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-13T13:25:22.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "log-out.png",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Resources\\log-out.png",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\Resources\\log-out.png",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\Resources\\log-out.png",
+              "RelativeToolTip": "QuanLyCauThu\\Resources\\log-out.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-11-14T06:50:49.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "frmChiTietCT.Designer.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmChiTietCT.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\frmChiTietCT.Designer.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\frmChiTietCT.Designer.cs",
+              "RelativeToolTip": "QuanLyCauThu\\frmChiTietCT.Designer.cs",
+              "ViewState": "AgIAADEBAAAAAAAAAAAkwIgBAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T01:55:24.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\App.config",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\App.config",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\App.config",
+              "RelativeToolTip": "QuanLyCauThu\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-13T13:35:49.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "packages.config",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\packages.config",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\packages.config",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\packages.config",
+              "RelativeToolTip": "QuanLyCauThu\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-13T12:45:41.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "QuanLyCauThu.cs",
+              "DocumentMoniker": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\QuanLyCauThu.cs",
+              "RelativeDocumentMoniker": "QuanLyCauThu\\QuanLyCauThu.cs",
+              "ToolTip": "D:\\QuanLyCauThu (1)\\QuanLyCauThu\\QuanLyCauThu.cs",
+              "RelativeToolTip": "QuanLyCauThu\\QuanLyCauThu.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T14:38:03.69Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

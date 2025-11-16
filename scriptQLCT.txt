@@ -1,0 +1,284 @@
+USE [QuanLyCauThu]
+GO
+/****** Object:  Table [dbo].[CAUTHU]    Script Date: 11/15/2025 9:00:00 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[CAUTHU](
+	[MaCT] [int] IDENTITY(1,1) NOT NULL,
+	[TenCauThu] [nvarchar](100) NOT NULL,
+	[ChieuCao_CanNang] [nvarchar](50) NULL,
+	[SoAo] [tinyint] NULL,
+	[ViTri] [char](10) NULL,
+	[NgaySinh] [date] NULL,
+	[QuocTich] [nvarchar](100) NULL,
+	[AnhCauThu] [nvarchar](255) NULL,
+PRIMARY KEY CLUSTERED 
+(
+	[MaCT] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+/****** Object:  Table [dbo].[DANGNHAP]    Script Date: 11/15/2025 9:00:00 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[DANGNHAP](
+	[HoTen] [nvarchar](100) NOT NULL,
+	[TenDangNhap] [varchar](50) NULL,
+	[MatKhau] [varchar](50) NOT NULL,
+	[Quyen] [nvarchar](50) NULL,
+PRIMARY KEY CLUSTERED 
+(
+	[HoTen] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+/****** Object:  Table [dbo].[HOPDONG]    Script Date: 11/15/2025 9:00:00 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[HOPDONG](
+	[MaHD] [int] IDENTITY(1,1) NOT NULL,
+	[MaCT] [int] NULL,
+	[CLBTruoc] [nvarchar](100) NULL,
+	[NgayBatDau] [date] NULL,
+	[NgayKetThuc] [date] NULL,
+	[GiaTriChuyenNhuong] [money] NULL,
+	[Luong] [money] NULL,
+	[DonVi] [char](5) NULL,
+	[GhiChu] [nvarchar](200) NULL,
+PRIMARY KEY CLUSTERED 
+(
+	[MaHD] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+/****** Object:  Table [dbo].[LICHTAP]    Script Date: 11/15/2025 9:00:00 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[LICHTAP](
+	[MaLich] [int] IDENTITY(1,1) NOT NULL,
+	[NgayTap] [date] NOT NULL,
+	[GioBatDau] [time](0) NOT NULL,
+	[GioKetThuc] [time](0) NOT NULL,
+	[DiaDiem] [nvarchar](100) NOT NULL,
+	[NoiDungTap] [nvarchar](255) NOT NULL,
+	[HLVPhuTrach] [int] NULL,
+	[GhiChu] [nvarchar](255) NULL,
+PRIMARY KEY CLUSTERED 
+(
+	[MaLich] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+/****** Object:  Table [dbo].[NHANVIEN]    Script Date: 11/15/2025 9:00:00 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[NHANVIEN](
+	[MaNV] [int] IDENTITY(1,1) NOT NULL,
+	[HoTen] [nvarchar](100) NULL,
+	[ChucVu] [nvarchar](50) NULL,
+	[NgaySinh] [date] NULL,
+	[Luong] [money] NULL,
+	[DonVi] [char](5) NULL,
+	[QuocTich] [nvarchar](100) NULL,
+	[AnhNhanVien] [nvarchar](255) NULL,
+PRIMARY KEY CLUSTERED 
+(
+	[MaNV] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+/****** Object:  Table [dbo].[SUCKHOE]    Script Date: 11/15/2025 9:00:00 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[SUCKHOE](
+	[MaSK] [int] IDENTITY(1,1) NOT NULL,
+	[MaCT] [int] NULL,
+	[TinhTrang] [nvarchar](100) NULL,
+	[NgayKiemTra] [date] NULL,
+	[GhiChu] [nvarchar](200) NULL,
+PRIMARY KEY CLUSTERED 
+(
+	[MaSK] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+/****** Object:  Table [dbo].[THANHVIEN]    Script Date: 11/15/2025 9:00:00 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[THANHVIEN](
+	[MSSV] [varchar](50) NOT NULL,
+	[Ten] [nvarchar](100) NULL,
+	[PhanCong] [nvarchar](100) NULL,
+	[AnhThanhVien] [nvarchar](255) NULL,
+PRIMARY KEY CLUSTERED 
+(
+	[MSSV] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+/****** Object:  Table [dbo].[THONGKE]    Script Date: 11/15/2025 9:00:00 PM ******/
+SET ANSI_NULLS ON
+GO
+SET QUOTED_IDENTIFIER ON
+GO
+CREATE TABLE [dbo].[THONGKE](
+	[MaTK] [int] IDENTITY(1,1) NOT NULL,
+	[MaCT] [int] NULL,
+	[MuaGiai] [nvarchar](20) NULL,
+	[SoLanRaSan] [int] NULL,
+	[SoBanThang] [int] NULL,
+	[SoKienTao] [int] NULL,
+	[TheVang] [int] NULL,
+	[TheDo] [int] NULL,
+PRIMARY KEY CLUSTERED 
+(
+	[MaTK] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY]
+GO
+SET IDENTITY_INSERT [dbo].[CAUTHU] ON 
+
+INSERT [dbo].[CAUTHU] ([MaCT], [TenCauThu], [ChieuCao_CanNang], [SoAo], [ViTri], [NgaySinh], [QuocTich], [AnhCauThu]) VALUES (1, N'Vinícius Júnior', N'1,76 m / 73 kg', 7, N'LW        ', CAST(N'2000-07-12' AS Date), N'Brazil', N'Images/download(1).jpg')
+INSERT [dbo].[CAUTHU] ([MaCT], [TenCauThu], [ChieuCao_CanNang], [SoAo], [ViTri], [NgaySinh], [QuocTich], [AnhCauThu]) VALUES (2, N'Kylian Mbappé', N'1,78 m / 75 kg', 10, N'ST        ', CAST(N'1998-12-20' AS Date), N'France', N'Images/download(2).jpg')
+INSERT [dbo].[CAUTHU] ([MaCT], [TenCauThu], [ChieuCao_CanNang], [SoAo], [ViTri], [NgaySinh], [QuocTich], [AnhCauThu]) VALUES (3, N'Rodrygo Goes', N'1,74 m / 64 kg', 11, N'RW        ', CAST(N'2001-01-09' AS Date), N'Brazil', N'Images/download(3).jpg')
+INSERT [dbo].[CAUTHU] ([MaCT], [TenCauThu], [ChieuCao_CanNang], [SoAo], [ViTri], [NgaySinh], [QuocTich], [AnhCauThu]) VALUES (4, N'Arda Guler', N'1,75 m / 68 kg', 15, N'LW        ', CAST(N'2005-02-25' AS Date), N'Turkey', N'Images/download(4).jpg')
+INSERT [dbo].[CAUTHU] ([MaCT], [TenCauThu], [ChieuCao_CanNang], [SoAo], [ViTri], [NgaySinh], [QuocTich], [AnhCauThu]) VALUES (5, N'Brahim Diaz', N'1,70 m / 68 kg', 21, N'CAM       ', CAST(N'1999-08-03' AS Date), N'Morroco', N'Images/download(5).jpg')
+INSERT [dbo].[CAUTHU] ([MaCT], [TenCauThu], [ChieuCao_CanNang], [SoAo], [ViTri], [NgaySinh], [QuocTich], [AnhCauThu]) VALUES (6, N'Federico Valverde', N'1,82 m / 78 kg', 8, N'CM        ', CAST(N'1998-07-22' AS Date), N'Uruguay', N'Images/download(6).jpg')
+INSERT [dbo].[CAUTHU] ([MaCT], [TenCauThu], [ChieuCao_CanNang], [SoAo], [ViTri], [NgaySinh], [QuocTich], [AnhCauThu]) VALUES (7, N'Gonzalo García Torres', N'1,82 m / 76 kg', 16, N'CAM       ', CAST(N'2004-03-23' AS Date), N'Spain', N'Images/download(7).jpg')
+INSERT [dbo].[CAUTHU] ([MaCT], [TenCauThu], [ChieuCao_CanNang], [SoAo], [ViTri], [NgaySinh], [QuocTich], [AnhCauThu]) VALUES (8, N'Jude Bellingham', N'1,86 m / 75 kg', 5, N'CAM       ', CAST(N'2003-06-29' AS Date), N'England', N'Images/download(8).jpg')
+INSERT [dbo].[CAUTHU] ([MaCT], [TenCauThu], [ChieuCao_CanNang], [SoAo], [ViTri], [NgaySinh], [QuocTich], [AnhCauThu]) VALUES (9, N'Aurelien Tchouameni', N'1,88 m / 76 kg', 14, N'CDM       ', CAST(N'2000-01-27' AS Date), N'France', N'Images/download(9).jpg')
+INSERT [dbo].[CAUTHU] ([MaCT], [TenCauThu], [ChieuCao_CanNang], [SoAo], [ViTri], [NgaySinh], [QuocTich], [AnhCauThu]) VALUES (10, N'Eduardo Camavinga', N'1,85 m / 72 kg', 6, N'CM        ', CAST(N'2002-11-10' AS Date), N'France', N'Images/download(10).jpg')
+INSERT [dbo].[CAUTHU] ([MaCT], [TenCauThu], [ChieuCao_CanNang], [SoAo], [ViTri], [NgaySinh], [QuocTich], [AnhCauThu]) VALUES (11, N'Antonio Rüdiger', N'1,90 m / 85 kg', 22, N'CB        ', CAST(N'1993-03-03' AS Date), N'Germany', N'Images/download(11).jpg')
+INSERT [dbo].[CAUTHU] ([MaCT], [TenCauThu], [ChieuCao_CanNang], [SoAo], [ViTri], [NgaySinh], [QuocTich], [AnhCauThu]) VALUES (12, N'Éder Militão', N'1,86 m / 78 kg', 3, N'CB        ', CAST(N'1998-01-18' AS Date), N'Brazil', N'Images/download(12).jpg')
+INSERT [dbo].[CAUTHU] ([MaCT], [TenCauThu], [ChieuCao_CanNang], [SoAo], [ViTri], [NgaySinh], [QuocTich], [AnhCauThu]) VALUES (13, N'Trent Alexander-Arnold', N'1,75 m / 69 kg', 66, N'RB        ', CAST(N'1998-10-07' AS Date), N'England', N'Images/download(13).jpg')
+INSERT [dbo].[CAUTHU] ([MaCT], [TenCauThu], [ChieuCao_CanNang], [SoAo], [ViTri], [NgaySinh], [QuocTich], [AnhCauThu]) VALUES (14, N'Ferland Mendy', N'1,80 m / 73 kg', 23, N'LB        ', CAST(N'1995-06-08' AS Date), N'France', N'Images/download(14).jpg')
+INSERT [dbo].[CAUTHU] ([MaCT], [TenCauThu], [ChieuCao_CanNang], [SoAo], [ViTri], [NgaySinh], [QuocTich], [AnhCauThu]) VALUES (15, N'Dani Carvajal', N'1,73 m / 73 kg', 2, N'RB        ', CAST(N'1992-01-11' AS Date), N'Spain', N'Images/download(15).jpg')
+INSERT [dbo].[CAUTHU] ([MaCT], [TenCauThu], [ChieuCao_CanNang], [SoAo], [ViTri], [NgaySinh], [QuocTich], [AnhCauThu]) VALUES (16, N'Thibaut Courtois', N'2,00 m / 82 kg', 1, N'GK        ', CAST(N'1992-11-05' AS Date), N'Belgium', N'Images/download(16).jpg')
+INSERT [dbo].[CAUTHU] ([MaCT], [TenCauThu], [ChieuCao_CanNang], [SoAo], [ViTri], [NgaySinh], [QuocTich], [AnhCauThu]) VALUES (51, N'minh', N'2,00 m / 82 kg', 55, N'GK        ', CAST(N'1992-11-05' AS Date), N'Belgium', NULL)
+SET IDENTITY_INSERT [dbo].[CAUTHU] OFF
+GO
+INSERT [dbo].[DANGNHAP] ([HoTen], [TenDangNhap], [MatKhau], [Quyen]) VALUES (N'Bích Hằng', N'hang', N'123', N'User')
+INSERT [dbo].[DANGNHAP] ([HoTen], [TenDangNhap], [MatKhau], [Quyen]) VALUES (N'Hà Thị Thủy Tiên', N'tien', N'123', N'Admin')
+INSERT [dbo].[DANGNHAP] ([HoTen], [TenDangNhap], [MatKhau], [Quyen]) VALUES (N'Huỳnh Khánh Bình', N'binh', N'123', N'User')
+INSERT [dbo].[DANGNHAP] ([HoTen], [TenDangNhap], [MatKhau], [Quyen]) VALUES (N'Lê Minh Hiếu', N'hieu', N'123', N'User')
+INSERT [dbo].[DANGNHAP] ([HoTen], [TenDangNhap], [MatKhau], [Quyen]) VALUES (N'Ngô Huỳnh Anh Quốc', N'anhquoc', N'123', N'User')
+INSERT [dbo].[DANGNHAP] ([HoTen], [TenDangNhap], [MatKhau], [Quyen]) VALUES (N'Vũ Hữu Viên Minh', N'minhvhv', N'123', N'admin')
+GO
+SET IDENTITY_INSERT [dbo].[HOPDONG] ON 
+
+INSERT [dbo].[HOPDONG] ([MaHD], [MaCT], [CLBTruoc], [NgayBatDau], [NgayKetThuc], [GiaTriChuyenNhuong], [Luong], [DonVi], [GhiChu]) VALUES (1, 1, N'Castilla', CAST(N'2022-06-30' AS Date), CAST(N'2028-07-01' AS Date), 145.0000, 8.0000, N'M€   ', N'Hợp đồng chính thức')
+INSERT [dbo].[HOPDONG] ([MaHD], [MaCT], [CLBTruoc], [NgayBatDau], [NgayKetThuc], [GiaTriChuyenNhuong], [Luong], [DonVi], [GhiChu]) VALUES (2, 2, N'PSG', CAST(N'2024-07-01' AS Date), CAST(N'2028-06-30' AS Date), 180.0000, 12.0000, N'M€   ', N'Gia nhập Real Madrid hè 2024, hợp đồng bom tấn')
+INSERT [dbo].[HOPDONG] ([MaHD], [MaCT], [CLBTruoc], [NgayBatDau], [NgayKetThuc], [GiaTriChuyenNhuong], [Luong], [DonVi], [GhiChu]) VALUES (3, 3, N'Castilla', CAST(N'2023-11-02' AS Date), CAST(N'2028-06-30' AS Date), 50.0000, 4.0000, N'M€   ', N'Ký gia hạn đến 2028')
+INSERT [dbo].[HOPDONG] ([MaHD], [MaCT], [CLBTruoc], [NgayBatDau], [NgayKetThuc], [GiaTriChuyenNhuong], [Luong], [DonVi], [GhiChu]) VALUES (4, 4, N'Fenerbahçe', CAST(N'2023-07-06' AS Date), CAST(N'2029-06-30' AS Date), 20.0000, 4.0000, N'M€   ', N'Gia nhập từ Fenerbahçe')
+INSERT [dbo].[HOPDONG] ([MaHD], [MaCT], [CLBTruoc], [NgayBatDau], [NgayKetThuc], [GiaTriChuyenNhuong], [Luong], [DonVi], [GhiChu]) VALUES (5, 5, N'AC Milan', CAST(N'2023-07-08' AS Date), CAST(N'2027-06-30' AS Date), 17.0000, 4.0000, N'M€   ', N'Trở lại từ AC Milan')
+INSERT [dbo].[HOPDONG] ([MaHD], [MaCT], [CLBTruoc], [NgayBatDau], [NgayKetThuc], [GiaTriChuyenNhuong], [Luong], [DonVi], [GhiChu]) VALUES (7, 6, N'Peñarol', CAST(N'2018-07-01' AS Date), CAST(N'2029-07-01' AS Date), 50.0000, 20.0000, NULL, N'Hợp đồng dài hạn')
+INSERT [dbo].[HOPDONG] ([MaHD], [MaCT], [CLBTruoc], [NgayBatDau], [NgayKetThuc], [GiaTriChuyenNhuong], [Luong], [DonVi], [GhiChu]) VALUES (8, 7, N'Borussia Dortmund', CAST(N'2025-07-01' AS Date), CAST(N'2029-06-30' AS Date), 150.0000, 12.0000, N'M€   ', N'Gonzalo García Torres')
+INSERT [dbo].[HOPDONG] ([MaHD], [MaCT], [CLBTruoc], [NgayBatDau], [NgayKetThuc], [GiaTriChuyenNhuong], [Luong], [DonVi], [GhiChu]) VALUES (9, 8, N'Birmingham City', CAST(N'2025-07-01' AS Date), CAST(N'2029-06-30' AS Date), 55.0000, 15.0000, N'M€   ', N'Jude Bellingham')
+INSERT [dbo].[HOPDONG] ([MaHD], [MaCT], [CLBTruoc], [NgayBatDau], [NgayKetThuc], [GiaTriChuyenNhuong], [Luong], [DonVi], [GhiChu]) VALUES (10, 9, N'Monaco', CAST(N'2025-07-01' AS Date), CAST(N'2029-06-30' AS Date), 30.0000, 14.0000, N'M€   ', N'Aurelien Tchouameni')
+INSERT [dbo].[HOPDONG] ([MaHD], [MaCT], [CLBTruoc], [NgayBatDau], [NgayKetThuc], [GiaTriChuyenNhuong], [Luong], [DonVi], [GhiChu]) VALUES (11, 10, N'Real Madrid', CAST(N'2025-07-01' AS Date), CAST(N'2029-06-30' AS Date), 18.0000, 16.0000, N'M€   ', N'Eduardo Camavinga')
+INSERT [dbo].[HOPDONG] ([MaHD], [MaCT], [CLBTruoc], [NgayBatDau], [NgayKetThuc], [GiaTriChuyenNhuong], [Luong], [DonVi], [GhiChu]) VALUES (12, 11, N'Chelsea', CAST(N'2025-07-01' AS Date), CAST(N'2029-06-30' AS Date), 100.0000, 10.0000, N'M€   ', N'Antonio Rüdiger')
+INSERT [dbo].[HOPDONG] ([MaHD], [MaCT], [CLBTruoc], [NgayBatDau], [NgayKetThuc], [GiaTriChuyenNhuong], [Luong], [DonVi], [GhiChu]) VALUES (13, 12, N'Real Madrid', CAST(N'2025-07-01' AS Date), CAST(N'2029-06-30' AS Date), 50.0000, 15.0000, N'M€   ', N'Éder Militão')
+INSERT [dbo].[HOPDONG] ([MaHD], [MaCT], [CLBTruoc], [NgayBatDau], [NgayKetThuc], [GiaTriChuyenNhuong], [Luong], [DonVi], [GhiChu]) VALUES (14, 13, N'Liverpool', CAST(N'2025-07-01' AS Date), CAST(N'2029-06-30' AS Date), 30.0000, 12.0000, N'M€   ', N'Trent Alexander-Arnold')
+INSERT [dbo].[HOPDONG] ([MaHD], [MaCT], [CLBTruoc], [NgayBatDau], [NgayKetThuc], [GiaTriChuyenNhuong], [Luong], [DonVi], [GhiChu]) VALUES (15, 14, N'Real Madrid', CAST(N'2025-07-01' AS Date), CAST(N'2029-06-30' AS Date), 15.0000, 13.0000, N'M€   ', N'Ferland Mendy')
+INSERT [dbo].[HOPDONG] ([MaHD], [MaCT], [CLBTruoc], [NgayBatDau], [NgayKetThuc], [GiaTriChuyenNhuong], [Luong], [DonVi], [GhiChu]) VALUES (16, 15, N'Real Madrid', CAST(N'2025-07-01' AS Date), CAST(N'2029-06-30' AS Date), 10.0000, 14.0000, N'M€   ', N'Dani Carvajal')
+INSERT [dbo].[HOPDONG] ([MaHD], [MaCT], [CLBTruoc], [NgayBatDau], [NgayKetThuc], [GiaTriChuyenNhuong], [Luong], [DonVi], [GhiChu]) VALUES (17, 16, N'Real Madrid', CAST(N'2025-07-01' AS Date), CAST(N'2029-06-30' AS Date), 150.0000, 18.0000, N'M€   ', N'Thibaut Courtois')
+INSERT [dbo].[HOPDONG] ([MaHD], [MaCT], [CLBTruoc], [NgayBatDau], [NgayKetThuc], [GiaTriChuyenNhuong], [Luong], [DonVi], [GhiChu]) VALUES (19, 51, N'HAGL', CAST(N'2025-07-01' AS Date), CAST(N'2029-06-30' AS Date), 15.0000, 16.0000, NULL, N'')
+SET IDENTITY_INSERT [dbo].[HOPDONG] OFF
+GO
+SET IDENTITY_INSERT [dbo].[LICHTAP] ON 
+
+INSERT [dbo].[LICHTAP] ([MaLich], [NgayTap], [GioBatDau], [GioKetThuc], [DiaDiem], [NoiDungTap], [HLVPhuTrach], [GhiChu]) VALUES (1, CAST(N'2025-10-11' AS Date), CAST(N'08:00:00' AS Time), CAST(N'10:30:00' AS Time), N'Sân tập A RealMadrid', N'Rèn thể lực ', 1, N'Chiều nghỉ')
+INSERT [dbo].[LICHTAP] ([MaLich], [NgayTap], [GioBatDau], [GioKetThuc], [DiaDiem], [NoiDungTap], [HLVPhuTrach], [GhiChu]) VALUES (2, CAST(N'2025-11-11' AS Date), CAST(N'15:00:00' AS Time), CAST(N'17:30:00' AS Time), N'Sân tập A RealMadrid', N'Chiến thuật + đá đối kháng', 1, N'Sáng nghỉ')
+INSERT [dbo].[LICHTAP] ([MaLich], [NgayTap], [GioBatDau], [GioKetThuc], [DiaDiem], [NoiDungTap], [HLVPhuTrach], [GhiChu]) VALUES (3, CAST(N'2025-11-12' AS Date), CAST(N'09:00:00' AS Time), CAST(N'11:00:00' AS Time), N'Sân phụ Valdebebas', N'Tập sút phạt và phản xạ', 2, NULL)
+SET IDENTITY_INSERT [dbo].[LICHTAP] OFF
+GO
+SET IDENTITY_INSERT [dbo].[NHANVIEN] ON 
+
+INSERT [dbo].[NHANVIEN] ([MaNV], [HoTen], [ChucVu], [NgaySinh], [Luong], [DonVi], [QuocTich], [AnhNhanVien]) VALUES (1, N'Carlo Ancelotti', N'HLV trưởng', CAST(N'1959-06-10' AS Date), 12.0000, N'M€   ', N'Italy', N'Images/Coach.jpg')
+INSERT [dbo].[NHANVIEN] ([MaNV], [HoTen], [ChucVu], [NgaySinh], [Luong], [DonVi], [QuocTich], [AnhNhanVien]) VALUES (2, N'Davide Ancelotti', N'Trợ lý HLV', CAST(N'1989-07-22' AS Date), 3.0000, N'M€   ', N'Italy', NULL)
+INSERT [dbo].[NHANVIEN] ([MaNV], [HoTen], [ChucVu], [NgaySinh], [Luong], [DonVi], [QuocTich], [AnhNhanVien]) VALUES (3, N'Luis Llopis', N'HLV thủ môn', CAST(N'1964-05-10' AS Date), 3.0000, N'M€   ', N'Spain', NULL)
+INSERT [dbo].[NHANVIEN] ([MaNV], [HoTen], [ChucVu], [NgaySinh], [Luong], [DonVi], [QuocTich], [AnhNhanVien]) VALUES (4, N'Antonio Pintus', N'HLV thể lực', CAST(N'1962-09-09' AS Date), 3.0000, N'M€   ', N'Italy', NULL)
+INSERT [dbo].[NHANVIEN] ([MaNV], [HoTen], [ChucVu], [NgaySinh], [Luong], [DonVi], [QuocTich], [AnhNhanVien]) VALUES (5, N'Niko Mihic', N'Nhân viên y tế', CAST(N'1975-03-15' AS Date), 3.5000, N'M€   ', N'Croatia', NULL)
+INSERT [dbo].[NHANVIEN] ([MaNV], [HoTen], [ChucVu], [NgaySinh], [Luong], [DonVi], [QuocTich], [AnhNhanVien]) VALUES (6, N'Francesco Mauri', N'Assistant Coach', CAST(N'1986-02-05' AS Date), 10.0000, N'M€   ', N'Italy', NULL)
+INSERT [dbo].[NHANVIEN] ([MaNV], [HoTen], [ChucVu], [NgaySinh], [Luong], [DonVi], [QuocTich], [AnhNhanVien]) VALUES (7, N'Hamidou Msaidie', N'HLV phân tích chiến thuật', CAST(N'1983-01-18' AS Date), 7.0000, N'M€   ', N'France', NULL)
+INSERT [dbo].[NHANVIEN] ([MaNV], [HoTen], [ChucVu], [NgaySinh], [Luong], [DonVi], [QuocTich], [AnhNhanVien]) VALUES (8, N'José Carlos García', N'Chuyên gia vật lý trị liệu', CAST(N'1975-03-25' AS Date), 5.0000, N'M€   ', N'France', NULL)
+INSERT [dbo].[NHANVIEN] ([MaNV], [HoTen], [ChucVu], [NgaySinh], [Luong], [DonVi], [QuocTich], [AnhNhanVien]) VALUES (10, N'Viên Minh', N'Ca sĩ', CAST(N'2006-05-31' AS Date), 5.0000, NULL, N'Vietnam', NULL)
+SET IDENTITY_INSERT [dbo].[NHANVIEN] OFF
+GO
+SET IDENTITY_INSERT [dbo].[SUCKHOE] ON 
+
+INSERT [dbo].[SUCKHOE] ([MaSK], [MaCT], [TinhTrang], [NgayKiemTra], [GhiChu]) VALUES (1, 3, N'Bình thường', CAST(N'2025-08-10' AS Date), N'Tình trạng thể lực tốt, đủ điều kiện thi đấu')
+INSERT [dbo].[SUCKHOE] ([MaSK], [MaCT], [TinhTrang], [NgayKiemTra], [GhiChu]) VALUES (2, 4, N'Chấn thương nhẹ', CAST(N'2025-08-15' AS Date), N'Đau cơ sau trận đấu, cần nghỉ 5 ngày')
+INSERT [dbo].[SUCKHOE] ([MaSK], [MaCT], [TinhTrang], [NgayKiemTra], [GhiChu]) VALUES (3, 5, N'Bình thường', CAST(N'2025-08-12' AS Date), N'Phong độ ổn định, không chấn thương')
+INSERT [dbo].[SUCKHOE] ([MaSK], [MaCT], [TinhTrang], [NgayKiemTra], [GhiChu]) VALUES (4, 6, N'Đang hồi phục', CAST(N'2025-08-18' AS Date), N'Vừa trở lại sau chấn thương đầu gối')
+INSERT [dbo].[SUCKHOE] ([MaSK], [MaCT], [TinhTrang], [NgayKiemTra], [GhiChu]) VALUES (5, 7, N'Bình thường', CAST(N'2025-08-20' AS Date), N'Sức khỏe tốt, được phép thi đấu toàn phần')
+SET IDENTITY_INSERT [dbo].[SUCKHOE] OFF
+GO
+INSERT [dbo].[THANHVIEN] ([MSSV], [Ten], [PhanCong], [AnhThanhVien]) VALUES (N'50.01.104.016', N'Huỳnh Khánh Bình', N'Làm báo cáo', N'Images/binh.jpg')
+INSERT [dbo].[THANHVIEN] ([MSSV], [Ten], [PhanCong], [AnhThanhVien]) VALUES (N'50.01.104.040', N'Nguyễn Thị Bích Hằng', N'Làm báo caó', N'Images/hang.jpg')
+INSERT [dbo].[THANHVIEN] ([MSSV], [Ten], [PhanCong], [AnhThanhVien]) VALUES (N'50.01.104.048', N'Lê Minh Hiếu', N'Tổng hợp mã nguồn', N'Images/hieu.jpg')
+INSERT [dbo].[THANHVIEN] ([MSSV], [Ten], [PhanCong], [AnhThanhVien]) VALUES (N'50.01.104.091', N'Vũ Hữu Viên Minh', N'Làm mã nguồn', N'Images/minh.jpg')
+INSERT [dbo].[THANHVIEN] ([MSSV], [Ten], [PhanCong], [AnhThanhVien]) VALUES (N'50.01.104.129', N'Ngô Huỳnh Anh QUốc', N'Thiết kế giao diện, mã nguồn', N'Images/quoc.jpg')
+GO
+SET IDENTITY_INSERT [dbo].[THONGKE] ON 
+
+INSERT [dbo].[THONGKE] ([MaTK], [MaCT], [MuaGiai], [SoLanRaSan], [SoBanThang], [SoKienTao], [TheVang], [TheDo]) VALUES (1, 1, N'2024 - 2025', 30, 22, 8, 6, 0)
+INSERT [dbo].[THONGKE] ([MaTK], [MaCT], [MuaGiai], [SoLanRaSan], [SoBanThang], [SoKienTao], [TheVang], [TheDo]) VALUES (2, 2, N'2024 - 2025', 34, 31, 3, 4, 1)
+INSERT [dbo].[THONGKE] ([MaTK], [MaCT], [MuaGiai], [SoLanRaSan], [SoBanThang], [SoKienTao], [TheVang], [TheDo]) VALUES (3, 3, N'2024 - 2025', 32, 14, 6, 5, 0)
+INSERT [dbo].[THONGKE] ([MaTK], [MaCT], [MuaGiai], [SoLanRaSan], [SoBanThang], [SoKienTao], [TheVang], [TheDo]) VALUES (4, 4, N'2024 - 2025', 28, 3, 2, 3, 0)
+INSERT [dbo].[THONGKE] ([MaTK], [MaCT], [MuaGiai], [SoLanRaSan], [SoBanThang], [SoKienTao], [TheVang], [TheDo]) VALUES (5, 5, N'2024 - 2025', 25, 6, 4, 3, 0)
+INSERT [dbo].[THONGKE] ([MaTK], [MaCT], [MuaGiai], [SoLanRaSan], [SoBanThang], [SoKienTao], [TheVang], [TheDo]) VALUES (6, 6, N'2024 - 2025', 36, 11, 4, 4, 0)
+INSERT [dbo].[THONGKE] ([MaTK], [MaCT], [MuaGiai], [SoLanRaSan], [SoBanThang], [SoKienTao], [TheVang], [TheDo]) VALUES (7, 7, N'2024 - 2025', 20, 5, 1, 2, 0)
+INSERT [dbo].[THONGKE] ([MaTK], [MaCT], [MuaGiai], [SoLanRaSan], [SoBanThang], [SoKienTao], [TheVang], [TheDo]) VALUES (8, 8, N'2024 - 2025', 31, 15, 9, 5, 1)
+INSERT [dbo].[THONGKE] ([MaTK], [MaCT], [MuaGiai], [SoLanRaSan], [SoBanThang], [SoKienTao], [TheVang], [TheDo]) VALUES (9, 9, N'2024 - 2025', 32, 0, 0, 6, 0)
+INSERT [dbo].[THONGKE] ([MaTK], [MaCT], [MuaGiai], [SoLanRaSan], [SoBanThang], [SoKienTao], [TheVang], [TheDo]) VALUES (10, 10, N'2024 - 2025', 30, 2, 2, 4, 0)
+INSERT [dbo].[THONGKE] ([MaTK], [MaCT], [MuaGiai], [SoLanRaSan], [SoBanThang], [SoKienTao], [TheVang], [TheDo]) VALUES (11, 11, N'2024 - 2025', 29, 3, 0, 3, 0)
+INSERT [dbo].[THONGKE] ([MaTK], [MaCT], [MuaGiai], [SoLanRaSan], [SoBanThang], [SoKienTao], [TheVang], [TheDo]) VALUES (12, 12, N'2024 - 2025', 18, 1, 0, 4, 0)
+INSERT [dbo].[THONGKE] ([MaTK], [MaCT], [MuaGiai], [SoLanRaSan], [SoBanThang], [SoKienTao], [TheVang], [TheDo]) VALUES (13, 13, N'2024 - 2025', 0, 0, 0, 0, 0)
+INSERT [dbo].[THONGKE] ([MaTK], [MaCT], [MuaGiai], [SoLanRaSan], [SoBanThang], [SoKienTao], [TheVang], [TheDo]) VALUES (14, 14, N'2024 - 2025', 14, 2, 1, 2, 0)
+INSERT [dbo].[THONGKE] ([MaTK], [MaCT], [MuaGiai], [SoLanRaSan], [SoBanThang], [SoKienTao], [TheVang], [TheDo]) VALUES (15, 15, N'2024 - 2025', 20, 1, 0, 5, 0)
+INSERT [dbo].[THONGKE] ([MaTK], [MaCT], [MuaGiai], [SoLanRaSan], [SoBanThang], [SoKienTao], [TheVang], [TheDo]) VALUES (16, 16, N'2024 - 2025', 30, 0, 0, 2, 0)
+SET IDENTITY_INSERT [dbo].[THONGKE] OFF
+GO
+/****** Object:  Index [UQ_SoAo]    Script Date: 11/15/2025 9:00:00 PM ******/
+ALTER TABLE [dbo].[CAUTHU] ADD  CONSTRAINT [UQ_SoAo] UNIQUE NONCLUSTERED 
+(
+	[SoAo] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, SORT_IN_TEMPDB = OFF, IGNORE_DUP_KEY = OFF, ONLINE = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+GO
+ALTER TABLE [dbo].[THONGKE] ADD  DEFAULT ((0)) FOR [SoLanRaSan]
+GO
+ALTER TABLE [dbo].[THONGKE] ADD  DEFAULT ((0)) FOR [SoBanThang]
+GO
+ALTER TABLE [dbo].[THONGKE] ADD  DEFAULT ((0)) FOR [SoKienTao]
+GO
+ALTER TABLE [dbo].[THONGKE] ADD  DEFAULT ((0)) FOR [TheVang]
+GO
+ALTER TABLE [dbo].[THONGKE] ADD  DEFAULT ((0)) FOR [TheDo]
+GO
+ALTER TABLE [dbo].[HOPDONG]  WITH CHECK ADD FOREIGN KEY([MaCT])
+REFERENCES [dbo].[CAUTHU] ([MaCT])
+GO
+ALTER TABLE [dbo].[LICHTAP]  WITH CHECK ADD FOREIGN KEY([HLVPhuTrach])
+REFERENCES [dbo].[NHANVIEN] ([MaNV])
+GO
+ALTER TABLE [dbo].[SUCKHOE]  WITH CHECK ADD FOREIGN KEY([MaCT])
+REFERENCES [dbo].[CAUTHU] ([MaCT])
+GO
+ALTER TABLE [dbo].[THONGKE]  WITH CHECK ADD FOREIGN KEY([MaCT])
+REFERENCES [dbo].[CAUTHU] ([MaCT])
+GO
