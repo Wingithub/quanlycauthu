@@ -40,6 +40,7 @@
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.lblLogo = new System.Windows.Forms.Label();
             this.uiPanelTitleBar = new Sunny.UI.UIPanel();
+            this.uibuttonExit = new Sunny.UI.UISymbolButton();
             this.lblTitle = new System.Windows.Forms.Label();
             this.uiPanel1 = new Sunny.UI.UIPanel();
             this.uiLabel6 = new Sunny.UI.UILabel();
@@ -53,7 +54,6 @@
             this.uiLabel5 = new Sunny.UI.UILabel();
             this.uiLabel2 = new Sunny.UI.UILabel();
             this.uiLabel1 = new Sunny.UI.UILabel();
-            this.uibuttonExit = new Sunny.UI.UISymbolButton();
             this.uiPanelMenu.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.uibtnDangXuat)).BeginInit();
             this.uiPanelLogo.SuspendLayout();
@@ -248,6 +248,22 @@
             this.uiPanelTitleBar.TextAlignment = System.Drawing.ContentAlignment.MiddleCenter;
             this.uiPanelTitleBar.MouseDown += new System.Windows.Forms.MouseEventHandler(this.uiPanelTitleBar_MouseDown);
             // 
+            // uibuttonExit
+            // 
+            this.uibuttonExit.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.uibuttonExit.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.uibuttonExit.FillColor = System.Drawing.Color.Red;
+            this.uibuttonExit.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
+            this.uibuttonExit.Location = new System.Drawing.Point(822, 11);
+            this.uibuttonExit.MinimumSize = new System.Drawing.Size(1, 1);
+            this.uibuttonExit.Name = "uibuttonExit";
+            this.uibuttonExit.RectColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(128)))));
+            this.uibuttonExit.Size = new System.Drawing.Size(53, 45);
+            this.uibuttonExit.Symbol = 61457;
+            this.uibuttonExit.TabIndex = 1;
+            this.uibuttonExit.TipsFont = new System.Drawing.Font("Microsoft Sans Serif", 9F);
+            this.uibuttonExit.Click += new System.EventHandler(this.uibuttonExit_Click);
+            // 
             // lblTitle
             // 
             this.lblTitle.Anchor = System.Windows.Forms.AnchorStyles.None;
@@ -412,22 +428,6 @@
             this.uiLabel1.TabIndex = 0;
             this.uiLabel1.Text = "  HALA MADRID Y NADA MÁS      ";
             this.uiLabel1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // uibuttonExit
-            // 
-            this.uibuttonExit.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.uibuttonExit.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.uibuttonExit.FillColor = System.Drawing.Color.Red;
-            this.uibuttonExit.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F);
-            this.uibuttonExit.Location = new System.Drawing.Point(822, 11);
-            this.uibuttonExit.MinimumSize = new System.Drawing.Size(1, 1);
-            this.uibuttonExit.Name = "uibuttonExit";
-            this.uibuttonExit.RectColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(128)))), ((int)(((byte)(128)))));
-            this.uibuttonExit.Size = new System.Drawing.Size(53, 45);
-            this.uibuttonExit.Symbol = 61457;
-            this.uibuttonExit.TabIndex = 1;
-            this.uibuttonExit.TipsFont = new System.Drawing.Font("Microsoft Sans Serif", 9F);
-            this.uibuttonExit.Click += new System.EventHandler(this.uibuttonExit_Click);
             // 
             // Main
             // 

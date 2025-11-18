@@ -470,8 +470,7 @@
               <Paragraph>
                 <TextRuns>
                   <TextRun>
-                    <Value>="Thời gian in: " &amp; Parameters!pThoiGianIn.Value
-</Value>
+                    <Value>="Thời gian in" + Datetime.Now.toString()</Value>
                     <Style />
                   </TextRun>
                 </TextRuns>
@@ -479,11 +478,41 @@
               </Paragraph>
             </Paragraphs>
             <rd:DefaultName>Textbox1</rd:DefaultName>
-            <Top>2.93in</Top>
-            <Left>3.91333in</Left>
+            <Top>2.72167in</Top>
+            <Left>4.28in</Left>
             <Height>0.25in</Height>
-            <Width>2.65833in</Width>
+            <Width>2.19167in</Width>
             <ZIndex>2</ZIndex>
+            <Style>
+              <Border>
+                <Style>None</Style>
+              </Border>
+              <PaddingLeft>2pt</PaddingLeft>
+              <PaddingRight>2pt</PaddingRight>
+              <PaddingTop>2pt</PaddingTop>
+              <PaddingBottom>2pt</PaddingBottom>
+            </Style>
+          </Textbox>
+          <Textbox Name="Textbox2">
+            <CanGrow>true</CanGrow>
+            <KeepTogether>true</KeepTogether>
+            <Paragraphs>
+              <Paragraph>
+                <TextRuns>
+                  <TextRun>
+                    <Value>="Người in " + Parameters!NguoiDung.Value</Value>
+                    <Style />
+                  </TextRun>
+                </TextRuns>
+                <Style />
+              </Paragraph>
+            </Paragraphs>
+            <rd:DefaultName>Textbox2</rd:DefaultName>
+            <Top>2.72167in</Top>
+            <Left>0.68833in</Left>
+            <Height>0.25in</Height>
+            <Width>2.04917in</Width>
+            <ZIndex>3</ZIndex>
             <Style>
               <Border>
                 <Style>None</Style>
@@ -557,7 +586,7 @@
     </ReportSection>
   </ReportSections>
   <ReportParameters>
-    <ReportParameter Name="pThoiGianIn">
+    <ReportParameter Name="NguoiDung">
       <DataType>String</DataType>
       <Prompt>ReportParameter1</Prompt>
     </ReportParameter>
@@ -570,7 +599,7 @@
         <CellDefinition>
           <ColumnIndex>0</ColumnIndex>
           <RowIndex>0</RowIndex>
-          <ParameterName>pThoiGianIn</ParameterName>
+          <ParameterName>NguoiDung</ParameterName>
         </CellDefinition>
       </CellDefinitions>
     </GridLayoutDefinition>

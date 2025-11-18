@@ -391,7 +391,7 @@
             this.MinimizeBox = false;
             this.Name = "frmHopDongCT";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "frmHopDong";
+            this.Text = "Hợp đồng";
             this.ZoomScaleRect = new System.Drawing.Rectangle(19, 19, 871, 568);
             this.Load += new System.EventHandler(this.frmHopDongCT_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();

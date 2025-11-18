@@ -1,22 +1,29 @@
-﻿using System;
+﻿using QuanLyCauThu;
+using Sunny.UI;
+using System;
 using System.Linq;
 using System.Windows.Forms;
-using Sunny.UI;
 
 namespace QuanLyCauThu
 {
     public partial class frmDangNhap : UIForm
     {
         QuanLyCauThuDataContext db = new QuanLyCauThuDataContext();
+        public static string name = "Default";
+
+
         public frmDangNhap()
         {
+           
             InitializeComponent();
+           
         }
 
         private void frmDangNhap_Load(object sender, EventArgs e)
         {
+           
         }
-       
+
         //btnDangNhap
         private void button1_Click(object sender, EventArgs e)
         {
@@ -30,28 +37,36 @@ namespace QuanLyCauThu
                 return;
             }
 
-            // Kiểm tra trong database
+            // Kiểm tra trong database - CHỈ lấy username trước
             var user = db.DANGNHAPs
-                         .FirstOrDefault(u => u.TenDangNhap == username && u.MatKhau == password);
+                         .FirstOrDefault(u => u.TenDangNhap == username);
 
             if (user != null)
             {
-                PhanQuyen.TenDangNhap = user.TenDangNhap;
-                PhanQuyen.HoTen = user.HoTen;
-                PhanQuyen.Quyen = user.Quyen;
+                // Xác minh mật khẩu đã mã hóa
+                if (PasswordHasher.VerifyPassword(password, user.MatKhau))
+                {
+                    PhanQuyen.TenDangNhap = user.TenDangNhap;
+                    name = user.HoTen;
+                    PhanQuyen.HoTen = user.HoTen;
+                    PhanQuyen.Quyen = user.Quyen;
 
-                MessageBox.Show($"Xin chào {user.HoTen}! Quyền: {user.Quyen}",
-                                "Đăng nhập thành công", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    MessageBox.Show($"Xin chào {user.HoTen}! Quyền: {user.Quyen}",
+                                  "Đăng nhập thành công", MessageBoxButtons.OK, MessageBoxIcon.Information);
 
-                this.Hide();
-                Main mainForm = new Main();
-                mainForm.ShowDialog();
+                    this.Hide();
+                    Main mainForm = new Main();
+                    mainForm.ShowDialog();
+                }
+                else
+                {
+                    MessageBox.Show("Tên đăng nhập hoặc mật khẩu không đúng.", "Đăng nhập thất bại", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                }
             }
             else
             {
                 MessageBox.Show("Tên đăng nhập hoặc mật khẩu không đúng.", "Đăng nhập thất bại", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
-
         }
 
         private void pictureBox2_Click(object sender, EventArgs e)
@@ -73,7 +88,5 @@ namespace QuanLyCauThu
             frmQuenMatKhaucs quenmatkhau = new frmQuenMatKhaucs();
             quenmatkhau.Show();
         }
-
-       
     }
 }

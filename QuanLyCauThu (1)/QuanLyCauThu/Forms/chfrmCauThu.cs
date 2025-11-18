@@ -91,7 +91,7 @@
                                 d.ChieuCao_CanNang,
                                 d.SoAo,
                                 d.ViTri,
-                                d.NgaySinh,
+                              
                                 d.QuocTich
                             };
 

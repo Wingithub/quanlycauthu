@@ -21,10 +21,16 @@ namespace QuanLyCauThu
 
         private void frmCauThuPrinter_Load(object sender, EventArgs e)
         {
-      
+            ReportParameter[] prm = new ReportParameter[1];
+            prm[0] = new ReportParameter("NguoiDung", frmDangNhap.name);
+
+            reportViewer1.LocalReport.SetParameters(prm);
             this.reportViewer1.RefreshReport();
+
            
         }
+
+        
 
         private void reportViewer1_Load(object sender, EventArgs e)
         {

@@ -381,7 +381,7 @@ namespace QuanLyCauThu
             this.MinimizeBox = false;
             this.Name = "frmChiTietCT";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "frmChiTiet";
+            this.Text = "Chi tiết cầu thủ";
             this.ZoomScaleRect = new System.Drawing.Rectangle(19, 19, 846, 539);
             this.Load += new System.EventHandler(this.frmChiTietCT_Load);
             ((System.ComponentModel.ISupportInitialize)(this.picCauThu)).EndInit();

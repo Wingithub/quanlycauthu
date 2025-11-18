@@ -19,6 +19,12 @@ namespace QuanLyCauThu
         private void frmThongKePrinter_Load(object sender, EventArgs e)
         {
             LoadData();
+            ReportParameter[] prm = new ReportParameter[1];
+            prm[0] = new ReportParameter("NguoiDung", frmDangNhap.name);
+
+            reportViewer1.LocalReport.SetParameters(prm);
+            this.reportViewer1.RefreshReport();
+
         }
 
         private void LoadData()

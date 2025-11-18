@@ -11,7 +11,7 @@ namespace QuanLyCauThu
         public static string TenDangNhap { get; set; }
         public static string HoTen { get; set; }
         public static string Quyen { get; set; } 
-        // Hàm kiểm tra quyền
+     
         public static bool CoQuyen(string quyenCanKiem)
         { 
             if (string.IsNullOrEmpty(Quyen)) return false;

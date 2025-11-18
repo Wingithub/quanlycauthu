@@ -59,7 +59,7 @@
             this.Controls.Add(this.reportViewer1);
             this.Controls.Add(this.reportViewer2);
             this.Name = "frmCauThuPrinter";
-            this.Text = "frmCauThuPrinter";
+            this.Text = "Report Cầu thủ";
             this.Load += new System.EventHandler(this.frmCauThuPrinter_Load);
             this.ResumeLayout(false);
 

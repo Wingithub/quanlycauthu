@@ -302,7 +302,7 @@
             this.MinimizeBox = false;
             this.Name = "frmChiTietLT";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "ChiTietLT";
+            this.Text = "Chi tiết lịch tập";
             this.ZoomScaleRect = new System.Drawing.Rectangle(19, 19, 800, 450);
             this.Load += new System.EventHandler(this.frmChiTietLT_Load);
             this.ResumeLayout(false);

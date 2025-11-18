@@ -165,6 +165,7 @@
     <Compile Include="frmThongKePrinter.Designer.cs">
       <DependentUpon>frmThongKePrinter.cs</DependentUpon>
     </Compile>
+    <Compile Include="PasswordHasher.cs" />
     <Compile Include="Main.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -196,6 +197,11 @@
       <AutoGen>True</AutoGen>
       <DesignTime>True</DesignTime>
       <DependentUpon>QuanLyCauThuDataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="QuanLyCauThuDataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>QuanLyCauThuDataSet2.xsd</DependentUpon>
     </Compile>
     <Compile Include="SqlServerTypes\Loader.cs" />
     <Compile Include="ThemeColor.cs" />
@@ -299,6 +305,17 @@
     </None>
     <None Include="QuanLyCauThuDataSet1.xss">
       <DependentUpon>QuanLyCauThuDataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="QuanLyCauThuDataSet2.xsc">
+      <DependentUpon>QuanLyCauThuDataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="QuanLyCauThuDataSet2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>QuanLyCauThuDataSet2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="QuanLyCauThuDataSet2.xss">
+      <DependentUpon>QuanLyCauThuDataSet2.xsd</DependentUpon>
     </None>
     <None Include="Resources\tyg.png" />
   </ItemGroup>

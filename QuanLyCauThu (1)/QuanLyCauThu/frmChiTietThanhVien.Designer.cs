@@ -35,7 +35,7 @@
             // 
             // picThanhVien
             // 
-            this.picThanhVien.Location = new System.Drawing.Point(211, 32);
+            this.picThanhVien.Location = new System.Drawing.Point(211, 35);
             this.picThanhVien.Name = "picThanhVien";
             this.picThanhVien.Size = new System.Drawing.Size(460, 449);
             this.picThanhVien.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -66,7 +66,7 @@
             this.MinimizeBox = false;
             this.Name = "frmChiTietThanhVien";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "frmChiTietThanhVien";
+            this.Text = "Chi tiết thành viên";
             this.ZoomScaleRect = new System.Drawing.Rectangle(19, 19, 800, 450);
             this.Load += new System.EventHandler(this.frmChiTietThanhVien_Load);
             ((System.ComponentModel.ISupportInitialize)(this.picThanhVien)).EndInit();

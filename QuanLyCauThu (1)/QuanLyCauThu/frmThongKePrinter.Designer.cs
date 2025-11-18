@@ -49,7 +49,7 @@
             this.ClientSize = new System.Drawing.Size(952, 582);
             this.Controls.Add(this.reportViewer1);
             this.Name = "frmThongKePrinter";
-            this.Text = "frmThongKePrinter";
+            this.Text = "Thống kê";
             this.Load += new System.EventHandler(this.frmThongKePrinter_Load);
             this.ResumeLayout(false);
 

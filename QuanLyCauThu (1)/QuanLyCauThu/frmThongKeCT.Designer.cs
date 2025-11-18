@@ -362,7 +362,7 @@
             this.MinimizeBox = false;
             this.Name = "frmThongKeCT";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.Text = "frmThongKeCT";
+            this.Text = "Thống kê";
             this.ZoomScaleRect = new System.Drawing.Rectangle(19, 19, 846, 539);
             this.Load += new System.EventHandler(this.frmThongKeCT_Load);
             ((System.ComponentModel.ISupportInitialize)(this.picCauThu)).EndInit();

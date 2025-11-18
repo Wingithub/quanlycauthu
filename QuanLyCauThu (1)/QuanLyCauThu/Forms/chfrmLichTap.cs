@@ -95,5 +95,10 @@ namespace QuanLyCauThu.Forms
             }
             LoadData();
         }
+
+        private void uibtnSucKhoePrinter_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

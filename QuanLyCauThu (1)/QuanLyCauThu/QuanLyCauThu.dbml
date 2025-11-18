@@ -1,13 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?><Database Name="QuanLyCauThu" Class="QuanLyCauThuDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
   <Connection Mode="AppSettings" ConnectionString="Data Source=DESKTOP-9AGQ7OI;Initial Catalog=QuanLyCauThu;Integrated Security=True;Trust Server Certificate=True" SettingsObjectName="QuanLyCauThu.Properties.Settings" SettingsPropertyName="QuanLyCauThuConnectionString" Provider="System.Data.SqlClient" />
-  <Table Name="dbo.DANGNHAP" Member="DANGNHAPs">
-    <Type Name="DANGNHAP">
-      <Column Name="HoTen" Type="System.String" DbType="NVarChar(100) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
-      <Column Name="TenDangNhap" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
-      <Column Name="MatKhau" Type="System.String" DbType="VarChar(50) NOT NULL" CanBeNull="false" />
-      <Column Name="Quyen" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
-    </Type>
-  </Table>
   <Table Name="dbo.HOPDONG" Member="HOPDONGs">
     <Type Name="HOPDONG">
       <Column Name="MaHD" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
@@ -35,16 +27,6 @@
       <Association Name="NHANVIEN_LICHTAP" Member="NHANVIEN" ThisKey="HLVPhuTrach" OtherKey="MaNV" Type="NHANVIEN" IsForeignKey="true" />
     </Type>
   </Table>
-  <Table Name="dbo.SUCKHOE" Member="SUCKHOEs">
-    <Type Name="SUCKHOE">
-      <Column Name="MaSK" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
-      <Column Name="MaCT" Type="System.Int32" DbType="Int" CanBeNull="true" />
-      <Column Name="TinhTrang" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
-      <Column Name="NgayKiemTra" Type="System.DateTime" DbType="Date" CanBeNull="true" />
-      <Column Name="GhiChu" Type="System.String" DbType="NVarChar(200)" CanBeNull="true" />
-      <Association Name="CAUTHU_SUCKHOE" Member="CAUTHU" ThisKey="MaCT" OtherKey="MaCT" Type="CAUTHU" IsForeignKey="true" />
-    </Type>
-  </Table>
   <Table Name="dbo.THONGKE" Member="THONGKEs">
     <Type Name="THONGKE">
       <Column Name="MaTK" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
@@ -69,7 +51,6 @@
       <Column Name="QuocTich" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
       <Column Name="AnhCauThu" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
       <Association Name="CAUTHU_HOPDONG" Member="HOPDONGs" ThisKey="MaCT" OtherKey="MaCT" Type="HOPDONG" />
-      <Association Name="CAUTHU_SUCKHOE" Member="SUCKHOEs" ThisKey="MaCT" OtherKey="MaCT" Type="SUCKHOE" />
       <Association Name="CAUTHU_THONGKE" Member="THONGKEs" ThisKey="MaCT" OtherKey="MaCT" Type="THONGKE" />
     </Type>
   </Table>
@@ -92,6 +73,16 @@
       <Column Name="Ten" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
       <Column Name="PhanCong" Type="System.String" DbType="NVarChar(100)" CanBeNull="true" />
       <Column Name="AnhThanhVien" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.DANGNHAP" Member="DANGNHAPs">
+    <Type Name="DANGNHAP">
+      <Column Name="HoTen" Type="System.String" DbType="NVarChar(100) NOT NULL" IsPrimaryKey="true" CanBeNull="false" />
+      <Column Name="TenDangNhap" Type="System.String" DbType="VarChar(50)" CanBeNull="true" />
+      <Column Name="MatKhau" Type="System.String" DbType="VarChar(50) NOT NULL" CanBeNull="false" />
+      <Column Name="Quyen" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="PasswordHash" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
+      <Column Name="Salt" Type="System.String" DbType="NVarChar(255)" CanBeNull="true" />
     </Type>
   </Table>
 </Database>

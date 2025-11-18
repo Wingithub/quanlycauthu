@@ -30,18 +30,12 @@ namespace QuanLyCauThu
 		
     #region Extensibility Method Definitions
     partial void OnCreated();
-    partial void InsertDANGNHAP(DANGNHAP instance);
-    partial void UpdateDANGNHAP(DANGNHAP instance);
-    partial void DeleteDANGNHAP(DANGNHAP instance);
     partial void InsertHOPDONG(HOPDONG instance);
     partial void UpdateHOPDONG(HOPDONG instance);
     partial void DeleteHOPDONG(HOPDONG instance);
     partial void InsertLICHTAP(LICHTAP instance);
     partial void UpdateLICHTAP(LICHTAP instance);
     partial void DeleteLICHTAP(LICHTAP instance);
-    partial void InsertSUCKHOE(SUCKHOE instance);
-    partial void UpdateSUCKHOE(SUCKHOE instance);
-    partial void DeleteSUCKHOE(SUCKHOE instance);
     partial void InsertTHONGKE(THONGKE instance);
     partial void UpdateTHONGKE(THONGKE instance);
     partial void DeleteTHONGKE(THONGKE instance);
@@ -54,6 +48,9 @@ namespace QuanLyCauThu
     partial void InsertTHANHVIEN(THANHVIEN instance);
     partial void UpdateTHANHVIEN(THANHVIEN instance);
     partial void DeleteTHANHVIEN(THANHVIEN instance);
+    partial void InsertDANGNHAP(DANGNHAP instance);
+    partial void UpdateDANGNHAP(DANGNHAP instance);
+    partial void DeleteDANGNHAP(DANGNHAP instance);
     #endregion
 		
 		public QuanLyCauThuDataContext() : 
@@ -86,14 +83,6 @@ namespace QuanLyCauThu
 			OnCreated();
 		}
 		
-		public System.Data.Linq.Table<DANGNHAP> DANGNHAPs
-		{
-			get
-			{
-				return this.GetTable<DANGNHAP>();
-			}
-		}
-		
 		public System.Data.Linq.Table<HOPDONG> HOPDONGs
 		{
 			get
@@ -107,14 +96,6 @@ namespace QuanLyCauThu
 			get
 			{
 				return this.GetTable<LICHTAP>();
-			}
-		}
-		
-		public System.Data.Linq.Table<SUCKHOE> SUCKHOEs
-		{
-			get
-			{
-				return this.GetTable<SUCKHOE>();
 			}
 		}
 		
@@ -149,138 +130,12 @@ namespace QuanLyCauThu
 				return this.GetTable<THANHVIEN>();
 			}
 		}
-	}
-	
-	[global::System.Data.Linq.Mapping.TableAttribute(Name="dbo.DANGNHAP")]
-	public partial class DANGNHAP : INotifyPropertyChanging, INotifyPropertyChanged
-	{
 		
-		private static PropertyChangingEventArgs emptyChangingEventArgs = new PropertyChangingEventArgs(String.Empty);
-		
-		private string _HoTen;
-		
-		private string _TenDangNhap;
-		
-		private string _MatKhau;
-		
-		private string _Quyen;
-		
-    #region Extensibility Method Definitions
-    partial void OnLoaded();
-    partial void OnValidate(System.Data.Linq.ChangeAction action);
-    partial void OnCreated();
-    partial void OnHoTenChanging(string value);
-    partial void OnHoTenChanged();
-    partial void OnTenDangNhapChanging(string value);
-    partial void OnTenDangNhapChanged();
-    partial void OnMatKhauChanging(string value);
-    partial void OnMatKhauChanged();
-    partial void OnQuyenChanging(string value);
-    partial void OnQuyenChanged();
-    #endregion
-		
-		public DANGNHAP()
-		{
-			OnCreated();
-		}
-		
-		[global::System.Data.Linq.Mapping.ColumnAttribute(Storage="_HoTen", DbType="NVarChar(100) NOT NULL", CanBeNull=false, IsPrimaryKey=true)]
-		public string HoTen
+		public System.Data.Linq.Table<DANGNHAP> DANGNHAPs
 		{
 			get
 			{
-				return this._HoTen;
-			}
-			set
-			{
-				if ((this._HoTen != value))
-				{
-					this.OnHoTenChanging(value);
-					this.SendPropertyChanging();
-					this._HoTen = value;
-					this.SendPropertyChanged("HoTen");
-					this.OnHoTenChanged();
-				}
-			}
-		}
-		
-		[global::System.Data.Linq.Mapping.ColumnAttribute(Storage="_TenDangNhap", DbType="VarChar(50)")]
-		public string TenDangNhap
-		{
-			get
-			{
-				return this._TenDangNhap;
-			}
-			set
-			{
-				if ((this._TenDangNhap != value))
-				{
-					this.OnTenDangNhapChanging(value);
-					this.SendPropertyChanging();
-					this._TenDangNhap = value;
-					this.SendPropertyChanged("TenDangNhap");
-					this.OnTenDangNhapChanged();
-				}
-			}
-		}
-		
-		[global::System.Data.Linq.Mapping.ColumnAttribute(Storage="_MatKhau", DbType="VarChar(50) NOT NULL", CanBeNull=false)]
-		public string MatKhau
-		{
-			get
-			{
-				return this._MatKhau;
-			}
-			set
-			{
-				if ((this._MatKhau != value))
-				{
-					this.OnMatKhauChanging(value);
-					this.SendPropertyChanging();
-					this._MatKhau = value;
-					this.SendPropertyChanged("MatKhau");
-					this.OnMatKhauChanged();
-				}
-			}
-		}
-		
-		[global::System.Data.Linq.Mapping.ColumnAttribute(Storage="_Quyen", DbType="NVarChar(50)")]
-		public string Quyen
-		{
-			get
-			{
-				return this._Quyen;
-			}
-			set
-			{
-				if ((this._Quyen != value))
-				{
-					this.OnQuyenChanging(value);
-					this.SendPropertyChanging();
-					this._Quyen = value;
-					this.SendPropertyChanged("Quyen");
-					this.OnQuyenChanged();
-				}
-			}
-		}
-		
-		public event PropertyChangingEventHandler PropertyChanging;
-		
-		public event PropertyChangedEventHandler PropertyChanged;
-		
-		protected virtual void SendPropertyChanging()
-		{
-			if ((this.PropertyChanging != null))
-			{
-				this.PropertyChanging(this, emptyChangingEventArgs);
-			}
-		}
-		
-		protected virtual void SendPropertyChanged(String propertyName)
-		{
-			if ((this.PropertyChanged != null))
-			{
-				this.PropertyChanged(this, new PropertyChangedEventArgs(propertyName));
+				return this.GetTable<DANGNHAP>();
 			}
 		}
 	}
@@ -851,205 +706,6 @@ namespace QuanLyCauThu
 		}
 	}
 	
-	[global::System.Data.Linq.Mapping.TableAttribute(Name="dbo.SUCKHOE")]
-	public partial class SUCKHOE : INotifyPropertyChanging, INotifyPropertyChanged
-	{
-		
-		private static PropertyChangingEventArgs emptyChangingEventArgs = new PropertyChangingEventArgs(String.Empty);
-		
-		private int _MaSK;
-		
-		private System.Nullable<int> _MaCT;
-		
-		private string _TinhTrang;
-		
-		private System.Nullable<System.DateTime> _NgayKiemTra;
-		
-		private string _GhiChu;
-		
-		private EntityRef<CAUTHU> _CAUTHU;
-		
-    #region Extensibility Method Definitions
-    partial void OnLoaded();
-    partial void OnValidate(System.Data.Linq.ChangeAction action);
-    partial void OnCreated();
-    partial void OnMaSKChanging(int value);
-    partial void OnMaSKChanged();
-    partial void OnMaCTChanging(System.Nullable<int> value);
-    partial void OnMaCTChanged();
-    partial void OnTinhTrangChanging(string value);
-    partial void OnTinhTrangChanged();
-    partial void OnNgayKiemTraChanging(System.Nullable<System.DateTime> value);
-    partial void OnNgayKiemTraChanged();
-    partial void OnGhiChuChanging(string value);
-    partial void OnGhiChuChanged();
-    #endregion
-		
-		public SUCKHOE()
-		{
-			this._CAUTHU = default(EntityRef<CAUTHU>);
-			OnCreated();
-		}
-		
-		[global::System.Data.Linq.Mapping.ColumnAttribute(Storage="_MaSK", AutoSync=AutoSync.OnInsert, DbType="Int NOT NULL IDENTITY", IsPrimaryKey=true, IsDbGenerated=true)]
-		public int MaSK
-		{
-			get
-			{
-				return this._MaSK;
-			}
-			set
-			{
-				if ((this._MaSK != value))
-				{
-					this.OnMaSKChanging(value);
-					this.SendPropertyChanging();
-					this._MaSK = value;
-					this.SendPropertyChanged("MaSK");
-					this.OnMaSKChanged();
-				}
-			}
-		}
-		
-		[global::System.Data.Linq.Mapping.ColumnAttribute(Storage="_MaCT", DbType="Int")]
-		public System.Nullable<int> MaCT
-		{
-			get
-			{
-				return this._MaCT;
-			}
-			set
-			{
-				if ((this._MaCT != value))
-				{
-					if (this._CAUTHU.HasLoadedOrAssignedValue)
-					{
-						throw new System.Data.Linq.ForeignKeyReferenceAlreadyHasValueException();
-					}
-					this.OnMaCTChanging(value);
-					this.SendPropertyChanging();
-					this._MaCT = value;
-					this.SendPropertyChanged("MaCT");
-					this.OnMaCTChanged();
-				}
-			}
-		}
-		
-		[global::System.Data.Linq.Mapping.ColumnAttribute(Storage="_TinhTrang", DbType="NVarChar(100)")]
-		public string TinhTrang
-		{
-			get
-			{
-				return this._TinhTrang;
-			}
-			set
-			{
-				if ((this._TinhTrang != value))
-				{
-					this.OnTinhTrangChanging(value);
-					this.SendPropertyChanging();
-					this._TinhTrang = value;
-					this.SendPropertyChanged("TinhTrang");
-					this.OnTinhTrangChanged();
-				}
-			}
-		}
-		
-		[global::System.Data.Linq.Mapping.ColumnAttribute(Storage="_NgayKiemTra", DbType="Date")]
-		public System.Nullable<System.DateTime> NgayKiemTra
-		{
-			get
-			{
-				return this._NgayKiemTra;
-			}
-			set
-			{
-				if ((this._NgayKiemTra != value))
-				{
-					this.OnNgayKiemTraChanging(value);
-					this.SendPropertyChanging();
-					this._NgayKiemTra = value;
-					this.SendPropertyChanged("NgayKiemTra");
-					this.OnNgayKiemTraChanged();
-				}
-			}
-		}
-		
-		[global::System.Data.Linq.Mapping.ColumnAttribute(Storage="_GhiChu", DbType="NVarChar(200)")]
-		public string GhiChu
-		{
-			get
-			{
-				return this._GhiChu;
-			}
-			set
-			{
-				if ((this._GhiChu != value))
-				{
-					this.OnGhiChuChanging(value);
-					this.SendPropertyChanging();
-					this._GhiChu = value;
-					this.SendPropertyChanged("GhiChu");
-					this.OnGhiChuChanged();
-				}
-			}
-		}
-		
-		[global::System.Data.Linq.Mapping.AssociationAttribute(Name="CAUTHU_SUCKHOE", Storage="_CAUTHU", ThisKey="MaCT", OtherKey="MaCT", IsForeignKey=true)]
-		public CAUTHU CAUTHU
-		{
-			get
-			{
-				return this._CAUTHU.Entity;
-			}
-			set
-			{
-				CAUTHU previousValue = this._CAUTHU.Entity;
-				if (((previousValue != value) 
-							|| (this._CAUTHU.HasLoadedOrAssignedValue == false)))
-				{
-					this.SendPropertyChanging();
-					if ((previousValue != null))
-					{
-						this._CAUTHU.Entity = null;
-						previousValue.SUCKHOEs.Remove(this);
-					}
-					this._CAUTHU.Entity = value;
-					if ((value != null))
-					{
-						value.SUCKHOEs.Add(this);
-						this._MaCT = value.MaCT;
-					}
-					else
-					{
-						this._MaCT = default(Nullable<int>);
-					}
-					this.SendPropertyChanged("CAUTHU");
-				}
-			}
-		}
-		
-		public event PropertyChangingEventHandler PropertyChanging;
-		
-		public event PropertyChangedEventHandler PropertyChanged;
-		
-		protected virtual void SendPropertyChanging()
-		{
-			if ((this.PropertyChanging != null))
-			{
-				this.PropertyChanging(this, emptyChangingEventArgs);
-			}
-		}
-		
-		protected virtual void SendPropertyChanged(String propertyName)
-		{
-			if ((this.PropertyChanged != null))
-			{
-				this.PropertyChanged(this, new PropertyChangedEventArgs(propertyName));
-			}
-		}
-	}
-	
 	[global::System.Data.Linq.Mapping.TableAttribute(Name="dbo.THONGKE")]
 	public partial class THONGKE : INotifyPropertyChanging, INotifyPropertyChanged
 	{
@@ -1345,8 +1001,6 @@ namespace QuanLyCauThu
 		
 		private EntitySet<HOPDONG> _HOPDONGs;
 		
-		private EntitySet<SUCKHOE> _SUCKHOEs;
-		
 		private EntitySet<THONGKE> _THONGKEs;
 		
     #region Extensibility Method Definitions
@@ -1374,7 +1028,6 @@ namespace QuanLyCauThu
 		public CAUTHU()
 		{
 			this._HOPDONGs = new EntitySet<HOPDONG>(new Action<HOPDONG>(this.attach_HOPDONGs), new Action<HOPDONG>(this.detach_HOPDONGs));
-			this._SUCKHOEs = new EntitySet<SUCKHOE>(new Action<SUCKHOE>(this.attach_SUCKHOEs), new Action<SUCKHOE>(this.detach_SUCKHOEs));
 			this._THONGKEs = new EntitySet<THONGKE>(new Action<THONGKE>(this.attach_THONGKEs), new Action<THONGKE>(this.detach_THONGKEs));
 			OnCreated();
 		}
@@ -1552,19 +1205,6 @@ namespace QuanLyCauThu
 			}
 		}
 		
-		[global::System.Data.Linq.Mapping.AssociationAttribute(Name="CAUTHU_SUCKHOE", Storage="_SUCKHOEs", ThisKey="MaCT", OtherKey="MaCT")]
-		public EntitySet<SUCKHOE> SUCKHOEs
-		{
-			get
-			{
-				return this._SUCKHOEs;
-			}
-			set
-			{
-				this._SUCKHOEs.Assign(value);
-			}
-		}
-		
 		[global::System.Data.Linq.Mapping.AssociationAttribute(Name="CAUTHU_THONGKE", Storage="_THONGKEs", ThisKey="MaCT", OtherKey="MaCT")]
 		public EntitySet<THONGKE> THONGKEs
 		{
@@ -1605,18 +1245,6 @@ namespace QuanLyCauThu
 		}
 		
 		private void detach_HOPDONGs(HOPDONG entity)
-		{
-			this.SendPropertyChanging();
-			entity.CAUTHU = null;
-		}
-		
-		private void attach_SUCKHOEs(SUCKHOE entity)
-		{
-			this.SendPropertyChanging();
-			entity.CAUTHU = this;
-		}
-		
-		private void detach_SUCKHOEs(SUCKHOE entity)
 		{
 			this.SendPropertyChanging();
 			entity.CAUTHU = null;
@@ -2002,6 +1630,188 @@ namespace QuanLyCauThu
 					this._AnhThanhVien = value;
 					this.SendPropertyChanged("AnhThanhVien");
 					this.OnAnhThanhVienChanged();
+				}
+			}
+		}
+		
+		public event PropertyChangingEventHandler PropertyChanging;
+		
+		public event PropertyChangedEventHandler PropertyChanged;
+		
+		protected virtual void SendPropertyChanging()
+		{
+			if ((this.PropertyChanging != null))
+			{
+				this.PropertyChanging(this, emptyChangingEventArgs);
+			}
+		}
+		
+		protected virtual void SendPropertyChanged(String propertyName)
+		{
+			if ((this.PropertyChanged != null))
+			{
+				this.PropertyChanged(this, new PropertyChangedEventArgs(propertyName));
+			}
+		}
+	}
+	
+	[global::System.Data.Linq.Mapping.TableAttribute(Name="dbo.DANGNHAP")]
+	public partial class DANGNHAP : INotifyPropertyChanging, INotifyPropertyChanged
+	{
+		
+		private static PropertyChangingEventArgs emptyChangingEventArgs = new PropertyChangingEventArgs(String.Empty);
+		
+		private string _HoTen;
+		
+		private string _TenDangNhap;
+		
+		private string _MatKhau;
+		
+		private string _Quyen;
+		
+		private string _PasswordHash;
+		
+		private string _Salt;
+		
+    #region Extensibility Method Definitions
+    partial void OnLoaded();
+    partial void OnValidate(System.Data.Linq.ChangeAction action);
+    partial void OnCreated();
+    partial void OnHoTenChanging(string value);
+    partial void OnHoTenChanged();
+    partial void OnTenDangNhapChanging(string value);
+    partial void OnTenDangNhapChanged();
+    partial void OnMatKhauChanging(string value);
+    partial void OnMatKhauChanged();
+    partial void OnQuyenChanging(string value);
+    partial void OnQuyenChanged();
+    partial void OnPasswordHashChanging(string value);
+    partial void OnPasswordHashChanged();
+    partial void OnSaltChanging(string value);
+    partial void OnSaltChanged();
+    #endregion
+		
+		public DANGNHAP()
+		{
+			OnCreated();
+		}
+		
+		[global::System.Data.Linq.Mapping.ColumnAttribute(Storage="_HoTen", DbType="NVarChar(100) NOT NULL", CanBeNull=false, IsPrimaryKey=true)]
+		public string HoTen
+		{
+			get
+			{
+				return this._HoTen;
+			}
+			set
+			{
+				if ((this._HoTen != value))
+				{
+					this.OnHoTenChanging(value);
+					this.SendPropertyChanging();
+					this._HoTen = value;
+					this.SendPropertyChanged("HoTen");
+					this.OnHoTenChanged();
+				}
+			}
+		}
+		
+		[global::System.Data.Linq.Mapping.ColumnAttribute(Storage="_TenDangNhap", DbType="VarChar(50)")]
+		public string TenDangNhap
+		{
+			get
+			{
+				return this._TenDangNhap;
+			}
+			set
+			{
+				if ((this._TenDangNhap != value))
+				{
+					this.OnTenDangNhapChanging(value);
+					this.SendPropertyChanging();
+					this._TenDangNhap = value;
+					this.SendPropertyChanged("TenDangNhap");
+					this.OnTenDangNhapChanged();
+				}
+			}
+		}
+		
+		[global::System.Data.Linq.Mapping.ColumnAttribute(Storage="_MatKhau", DbType="VarChar(50) NOT NULL", CanBeNull=false)]
+		public string MatKhau
+		{
+			get
+			{
+				return this._MatKhau;
+			}
+			set
+			{
+				if ((this._MatKhau != value))
+				{
+					this.OnMatKhauChanging(value);
+					this.SendPropertyChanging();
+					this._MatKhau = value;
+					this.SendPropertyChanged("MatKhau");
+					this.OnMatKhauChanged();
+				}
+			}
+		}
+		
+		[global::System.Data.Linq.Mapping.ColumnAttribute(Storage="_Quyen", DbType="NVarChar(50)")]
+		public string Quyen
+		{
+			get
+			{
+				return this._Quyen;
+			}
+			set
+			{
+				if ((this._Quyen != value))
+				{
+					this.OnQuyenChanging(value);
+					this.SendPropertyChanging();
+					this._Quyen = value;
+					this.SendPropertyChanged("Quyen");
+					this.OnQuyenChanged();
+				}
+			}
+		}
+		
+		[global::System.Data.Linq.Mapping.ColumnAttribute(Storage="_PasswordHash", DbType="NVarChar(255)")]
+		public string PasswordHash
+		{
+			get
+			{
+				return this._PasswordHash;
+			}
+			set
+			{
+				if ((this._PasswordHash != value))
+				{
+					this.OnPasswordHashChanging(value);
+					this.SendPropertyChanging();
+					this._PasswordHash = value;
+					this.SendPropertyChanged("PasswordHash");
+					this.OnPasswordHashChanged();
+				}
+			}
+		}
+		
+		[global::System.Data.Linq.Mapping.ColumnAttribute(Storage="_Salt", DbType="NVarChar(255)")]
+		public string Salt
+		{
+			get
+			{
+				return this._Salt;
+			}
+			set
+			{
+				if ((this._Salt != value))
+				{
+					this.OnSaltChanging(value);
+					this.SendPropertyChanging();
+					this._Salt = value;
+					this.SendPropertyChanged("Salt");
+					this.OnSaltChanged();
 				}
 			}
 		}
